@@ -1,5 +1,6 @@
 Ética
 Evidencia III
+
 Requisitos que debe cumplir el código según la ley vigente.
 
 Propiedad Intelectual: Es crucial respetar los derechos de autor y las licencias de software utilizadas en el código.
